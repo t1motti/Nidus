@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nidus. — Real Estate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="logo">nidus.</div>
+            <nav>
+                <ul>
+                    <li><a href="#">Residences</a></li>
+                    <li><a href="#">Explore</a></li>
+                    <li><a href="#">Journal</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Hero -->
+        <section class="hero">
+            <h1>sanctuaries that breathe</h1>
+            <p>Curated properties for those who seek space, light, and intention.<br>Minimal. timeless. yours.</p>
+            <div class="hero-actions">
+                <button class="btn btn-primary" onclick="scrollToListings()">Discover listings</button>
+                <button class="btn btn-outline" id="openModalBtn">Inquire</button>
+            </div>
+        </section>
+
+        <!-- Filters -->
+        <section class="filters" id="filters">
+            <button class="filter-btn active" data-filter="all">All spaces</button>
+            <button class="filter-btn" data-filter="apartment">Apartments</button>
+            <button class="filter-btn" data-filter="house">Houses</button>
+            <button class="filter-btn" data-filter="penthouse">Penthouses</button>
+        </section>
+
+        <!-- Listings -->
+        <section class="listings" id="listings-container">
+            
+            <!-- Card 1 -->
+            <article class="card" data-category="apartment">
+                <div class="card-image">
+                    <div class="badge">Exclusive</div>
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1200&auto=format&fit=crop" alt="Mirio Loft Interior">
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <h2 class="card-title">Mirio Loft</h2>
+                    </div>
+                    <div class="card-location">
+                        <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        Tribeca, New York
+                    </div>
+                    <div class="card-price">$1,285,000</div>
+                    <div class="card-features">
+                        <div class="feature">
+                            <svg viewBox="0 0 24 24"><path d="M3 21v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8M3 21h18M5 11V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4M8 7h8"></path></svg>
+                            2 beds
+                        </div>
+                        <div class="feature">
+                            <svg viewBox="0 0 24 24"><path d="M4 12h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2zM6 12V6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v6M8 20v2M16 20v2"></path></svg>
+                            2 baths
+                        </div>
+                        <div class="feature">
+                            <svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zM3 9h18M9 21V9"></path></svg>
+                            1,240 sqft
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="card" data-category="house">
+                <div class="card-image">
+                    <div class="badge">New</div>
+                    <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?q=80&w=1200&auto=format&fit=crop" alt="Casa Nórdica Exterior">
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <h2 class="card-title">Casa Nórdica</h2>
+                    </div>
+                    <div class="card-location">
+                        <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        Pacific Heights, San Francisco
+                    </div>
+                    <div class="card-price">$2,490,000</div>
+                    <div class="card-features">
+                        <div class="feature">
+                            <svg viewBox="0 0 24 24"><path d="M3 21v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8M3 21h18M5 11V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4M8 7h8"></path></svg>
+                            3 beds
+                        </div>
+                        <div class="feature">
+                            <svg viewBox="0 0 24 24"><path d="M4 12h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2zM6 12V6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v6M8 20v2M16 20v2"></path></svg>
+                            2.5 baths
+                        </div>
+                        <div class="feature">
+                            <svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zM3 9h18M9 21V9"></path></svg>
+                            2,100 sqft
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="card" data-category="penthouse">
+                <div class="card-image">
+                    <div class="badge">Exclusive</div>
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1200&auto=format&fit=crop" alt="Eclipse Penthouse">
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <h2 class="card-title">Eclipse Penthouse</h2>
+                    </div>
+                    <div class="card-location">
+                        <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        Downtown, Austin
+                    </div>
+                    <div class="card-price">$3,175,000</div>
+                    <div class="card-features">
+                        <div class="feature">
+                            <svg viewBox="0 0 24 24"><path d="M3 21v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8M3 21h18M5 11V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4M8 7h8"></path></svg>
+                            3 beds
+                        </div>
+                        <div class="feature">
+                            <svg viewBox="0 0 24 24"><path d="M4 12h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2zM6 12V6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v6M8 20v2M16 20v2"></path></svg>
+                            3 baths
+                        </div>
+                        <div class="feature">
+                            <svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zM3 9h18M9 21V9"></path></svg>
+                            2,450 sqft
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="card" data-category="house">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=1200&auto=format&fit=crop" alt="Silent Garden">
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <h2 class="card-title">Silent Garden</h2>
+                    </div>
+                    <div class="card-location">
+                        <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        Silver Lake, Los Angeles
+                    </div>
+                    <div class="card-price">$1,790,000</div>
+                    <div class="card-features">
+                        <div class="feature">
+                            <svg viewBox="0 0 24 24"><path d="M3 21v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8M3 21h18M5 11V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4M8 7h8"></path></svg>
+                            3 beds
+                        </div>
+                        <div class="feature">
+                            <svg viewBox="0 0 24 24"><path d="M4 12h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2zM6 12V6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v6M8 20v2M16 20v2"></path></svg>
+                            2 baths
+                        </div>
+                        <div class="feature">
+                            <svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zM3 9h18M9 21V9"></path></svg>
+                            1,890 sqft
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 5 -->
+            <article class="card" data-category="apartment">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop" alt="Atelier 850">
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <h2 class="card-title">Atelier 850</h2>
+                    </div>
+                    <div class="card-location">
+                        <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        Wynwood, Miami
+                    </div>
+                    <div class="card-price">$925,000</div>
+                    <div class="card-features">
+                        <div class="feature">
+                            <svg viewBox="0 0 24 24"><path d="M3 21v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8M3 21h18M5 11V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4M8 7h8"></path></svg>
+                            1 beds
+                        </div>
+                        <div class="feature">
+                            <svg viewBox="0 0 24 24"><path d="M4 12h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2zM6 12V6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v6M8 20v2M16 20v2"></path></svg>
+                            1.5 baths
+                        </div>
+                        <div class="feature">
+                            <svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zM3 9h18M9 21V9"></path></svg>
+                            980 sqft
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 6 -->
+            <article class="card" data-category="penthouse">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=1200&auto=format&fit=crop" alt="Cloud Terrace">
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <h2 class="card-title">Cloud Terrace</h2>
+                    </div>
+                    <div class="card-location">
+                        <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        South Lake Union, Seattle
+                    </div>
+                    <div class="card-price">$1,695,000</div>
+                    <div class="card-features">
+                        <div class="feature">
+                            <svg viewBox="0 0 24 24"><path d="M3 21v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8M3 21h18M5 11V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4M8 7h8"></path></svg>
+                            2 beds
+                        </div>
+                        <div class="feature">
+                            <svg viewBox="0 0 24 24"><path d="M4 12h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2zM6 12V6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v6M8 20v2M16 20v2"></path></svg>
+                            2 baths
+                        </div>
+                        <div class="feature">
+                            <svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zM3 9h18M9 21V9"></path></svg>
+                            1,520 sqft
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>© 2025 nidus — real estate with subtle presence.</p>
+            <div class="footer-credit">Powered by <span>Tymofiej Husakov</span></div>
+        </footer>
+    </div>
+
+    <!-- Modal Inquire -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <button class="modal-close" id="closeModalBtn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+            
+            <div class="form-content" id="formContent">
+                <h2>Make an inquiry</h2>
+                <p>Leave your details and our curator will contact you shortly.</p>
+                
+                <form id="inquiryForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message (Optional)</label>
+                        <textarea id="message" rows="3" placeholder="I'm interested in..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit" id="submitBtn">
+                        Send Inquiry
+                    </button>
+                </form>
+            </div>
+
+            <div class="success-message" id="successMessage">
+                <div class="checkmark-circle">
+                    <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <h2>Message Sent!</h2>
+                <p>Thank you for reaching out. We will get back to you within 24 hours.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
